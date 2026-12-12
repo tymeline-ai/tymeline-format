@@ -1,0 +1,19 @@
+Licence for the documents in this directory
+============================================
+
+The specification material in this repository is licensed under the
+Creative Commons Attribution 4.0 International licence (CC-BY 4.0).
+
+Copyright 2026 Mr Palmer.
+
+Deed:       https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You may copy, redistribute and adapt these documents for any purpose,
+including commercially, provided you give appropriate credit, link to
+the licence and indicate if changes were made. The documents are
+provided "as is", without warranty of any kind.
+
+See LICENSE-DOCS.md for the full statement of coverage. Code is
+licensed separately (server BSL 1.1; SDKs and conformance suite
+Apache-2.0). Tymeline trademarks are reserved by Mr Palmer.
