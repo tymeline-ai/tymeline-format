@@ -1,0 +1,445 @@
+{
+ "suite": "tymeline-conformance",
+ "version": "0.4.0",
+ "generated_at": "2026-12-12T23:16:27Z",
+ "mode": "base-url",
+ "certification": "none \u2014 passing confers no certification mark ",
+ "adapters": {
+  "raw": [
+   {
+    "id": "C01",
+    "name": "auth: missing/forged key -> 401 + error model",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C02",
+    "name": "scope: read-only key cannot write",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C03",
+    "name": "binding: agent_id must match key principal",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C04",
+    "name": "write/recall round-trip with checksum + provenance",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C05",
+    "name": "idempotency: duplicate key -> one record",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C06",
+    "name": "search returns provenance",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C07",
+    "name": "approval gate: agent cannot approve, human can",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C08",
+    "name": "handover continuity across agents",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C09",
+    "name": "briefing shape",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C10",
+    "name": "verify reports ok",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C11",
+    "name": "validation error model (422)",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C12",
+    "name": "timeline cursor pagination",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C14",
+    "name": "SDK redaction: secrets never persist",
+    "status": "skipped",
+    "detail": "SDK-only scenario"
+   },
+   {
+    "id": "C15",
+    "name": "SDK offline spool replay (exactly once)",
+    "status": "skipped",
+    "detail": "SDK-only scenario"
+   },
+   {
+    "id": "C16",
+    "name": "scope matrix: promote human-only; promote-propose local default vs hosted explicit",
+    "status": "skipped",
+    "detail": "needs spawn mode (hosted vault)"
+   },
+   {
+    "id": "C17",
+    "name": "key rotation: old key works in grace, 401 after",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C18",
+    "name": "revocation immediacy: revoked key 401 within 1s (REST + MCP HTTP)",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C19",
+    "name": "per-project scopes: project A key cannot touch project B",
+    "status": "skipped",
+    "detail": "needs spawn-mode second project"
+   },
+   {
+    "id": "C20",
+    "name": "OAuth PKCE flow: wrong verifier rejected, refresh rotation + reuse revokes family",
+    "status": "skipped",
+    "detail": "needs spawn-mode OAuth provisioning"
+   },
+   {
+    "id": "C21",
+    "name": "OAuth promote: human token approves, agent key cannot",
+    "status": "skipped",
+    "detail": "needs spawn-mode OAuth provisioning"
+   },
+   {
+    "id": "C22",
+    "name": "session issuance: create, write, end; disabled agent refused",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C23",
+    "name": "structured handover: 422 field lists, idempotent repeat, chain continues",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C24",
+    "name": "orphan partial handover: sweep closes stale session, briefing flags partial, late write corrects",
+    "status": "skipped",
+    "detail": "needs spawn mode (vault threshold control)"
+   },
+   {
+    "id": "C25",
+    "name": "continuity briefing: A\u2192B outstanding transfer via briefing + resume, chain links back",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C26",
+    "name": "context: budget + provenance + debug parity",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C27",
+    "name": "briefing: sections + evidenced outstanding completion",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C28",
+    "name": "context: filters honoured + budget accounting",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C29",
+    "name": "graph neighbours/path/provenance on the section 9 worked example",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C30",
+    "name": "graph query stability + lazy sync",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C31",
+    "name": "inferred-edge promotion gate: 0.75 surfacing, no auto-promote, human approval writes Markdown",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C32",
+    "name": "embeddings: hybrid search finds a paraphrase keyword search misses (real provider)",
+    "status": "skipped",
+    "detail": "C32 needs a real embedding provider (active_model='', degraded=False)"
+   },
+   {
+    "id": "C33",
+    "name": "embeddings: hybrid contract, active-model reporting, vector component in debug",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C34",
+    "name": "webhooks: signed delivery, HMAC verify, minimal payload, delete stops delivery",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C35",
+    "name": "webhooks: backoff retries with stable event ids; dead-letter + redelivery",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C36",
+    "name": "webhooks: SSRF guard, human-only creation, per-project visibility, secret shown once",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C13",
+    "name": "rate limiting",
+    "status": "skipped",
+    "detail": "needs spawn mode"
+   }
+  ],
+  "python": [
+   {
+    "id": "C01",
+    "name": "auth: missing/forged key -> 401 + error model",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C02",
+    "name": "scope: read-only key cannot write",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C03",
+    "name": "binding: agent_id must match key principal",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C04",
+    "name": "write/recall round-trip with checksum + provenance",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C05",
+    "name": "idempotency: duplicate key -> one record",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C06",
+    "name": "search returns provenance",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C07",
+    "name": "approval gate: agent cannot approve, human can",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C08",
+    "name": "handover continuity across agents",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C09",
+    "name": "briefing shape",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C10",
+    "name": "verify reports ok",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C11",
+    "name": "validation error model (422)",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C12",
+    "name": "timeline cursor pagination",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C14",
+    "name": "SDK redaction: secrets never persist",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C15",
+    "name": "SDK offline spool replay (exactly once)",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C16",
+    "name": "scope matrix: promote human-only; promote-propose local default vs hosted explicit",
+    "status": "skipped",
+    "detail": "needs spawn mode (hosted vault)"
+   },
+   {
+    "id": "C17",
+    "name": "key rotation: old key works in grace, 401 after",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C18",
+    "name": "revocation immediacy: revoked key 401 within 1s (REST + MCP HTTP)",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C19",
+    "name": "per-project scopes: project A key cannot touch project B",
+    "status": "skipped",
+    "detail": "needs spawn-mode second project"
+   },
+   {
+    "id": "C20",
+    "name": "OAuth PKCE flow: wrong verifier rejected, refresh rotation + reuse revokes family",
+    "status": "skipped",
+    "detail": "needs spawn-mode OAuth provisioning"
+   },
+   {
+    "id": "C21",
+    "name": "OAuth promote: human token approves, agent key cannot",
+    "status": "skipped",
+    "detail": "needs spawn-mode OAuth provisioning"
+   },
+   {
+    "id": "C22",
+    "name": "session issuance: create, write, end; disabled agent refused",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C23",
+    "name": "structured handover: 422 field lists, idempotent repeat, chain continues",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C24",
+    "name": "orphan partial handover: sweep closes stale session, briefing flags partial, late write corrects",
+    "status": "skipped",
+    "detail": "needs spawn mode (vault threshold control)"
+   },
+   {
+    "id": "C25",
+    "name": "continuity briefing: A\u2192B outstanding transfer via briefing + resume, chain links back",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C26",
+    "name": "context: budget + provenance + debug parity",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C27",
+    "name": "briefing: sections + evidenced outstanding completion",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C28",
+    "name": "context: filters honoured + budget accounting",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C29",
+    "name": "graph neighbours/path/provenance on the section 9 worked example",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C30",
+    "name": "graph query stability + lazy sync",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C31",
+    "name": "inferred-edge promotion gate: 0.75 surfacing, no auto-promote, human approval writes Markdown",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C32",
+    "name": "embeddings: hybrid search finds a paraphrase keyword search misses (real provider)",
+    "status": "skipped",
+    "detail": "C32 needs a real embedding provider (active_model='', degraded=False)"
+   },
+   {
+    "id": "C33",
+    "name": "embeddings: hybrid contract, active-model reporting, vector component in debug",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C34",
+    "name": "webhooks: signed delivery, HMAC verify, minimal payload, delete stops delivery",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C35",
+    "name": "webhooks: backoff retries with stable event ids; dead-letter + redelivery",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C36",
+    "name": "webhooks: SSRF guard, human-only creation, per-project visibility, secret shown once",
+    "status": "pass",
+    "detail": ""
+   },
+   {
+    "id": "C13",
+    "name": "rate limiting",
+    "status": "skipped",
+    "detail": "needs spawn mode"
+   }
+  ]
+ }
+}

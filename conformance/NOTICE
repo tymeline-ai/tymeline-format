@@ -1,0 +1,11 @@
+Tymeline conformance suite
+Copyright 2026 Mr Palmer
+
+The conformance suite code in this directory is licensed under the
+Apache License, Version 2.0. See LICENSE in this directory for the
+licence text. (The Tymeline server is licensed separately under
+BSL 1.1; that licence does not apply to this suite.)
+
+Passing this suite confers no "Tymeline-compatible" certification
+mark and no right to use Tymeline branding. The certification mark is
+deferred; see README.md in this directory.
